@@ -1,9 +1,8 @@
 # root-measure
 
-`root-measure` is a Codex plugin for root image measurement built around the
-validated RhizoVision Explorer CLI workflow. It packages install checks,
-guided usage, transparent run artifacts, and reproducibility-oriented evidence
-into a single plugin and CLI.
+**批量分析根系扫描图像，导出根长、直径和表面积等指标。** Root Measure 把 RhizoVision Explorer 接入 Codex 和命令行。先核对扫描 DPI 或每毫米像素数，再解释实际长度和面积。
+
+**Root image analysis with RhizoVision Explorer.** Run a folder of scans through the Codex plugin or CLI. Check the intermediate images in `viewer.html` alongside the measurements in `features.csv`. Physical units depend on accurate image calibration.
 
 Current version: `0.2.0-beta`
 
