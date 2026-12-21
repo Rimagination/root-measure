@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/root-measure-product-infographic.png" alt="根系测量" width="720">
+</p>
+
 # root-measure
 
 **简体中文** · [English](./README.en.md)
@@ -11,8 +15,6 @@
 当前版本 `0.2.0-beta`
 
 [快速开始](#快速开始) · [输出内容](#输出内容) · [公开数据复现](#公开数据复现)
-
-![Root Measure product workflow](assets/root-measure-product-infographic.png)
 
 先将 `viewer.html` 中的分割轮廓与原图对照，再按文件名检查 `features.csv` 中的记录。
 
