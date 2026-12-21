@@ -2,6 +2,8 @@
   <img src="assets/root-measure-product-infographic.png" alt="Root measurement" width="720">
 </p>
 
+<div align="center">
+
 # root-measure
 
 [简体中文](./README.md) · **English**
@@ -11,6 +13,8 @@
 Version `0.2.0-beta`
 
 [Quick start](#quick-start) · [Outputs](#outputs) · [Public reproduction](#public-reproduction)
+
+</div>
 
 Compare the segmentation overlay with the original scan, then locate the same file in `features.csv`.
 
